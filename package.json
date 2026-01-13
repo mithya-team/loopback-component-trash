@@ -1,0 +1,21 @@
+{
+  "name": "loopback-component-trash",
+  "version": "1.0.3",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ssh://git-codecommit.ap-southeast-1.amazonaws.com/v1/repos/loopback-component-trash"
+  },
+  "dependencies": {
+    "http-status-code": "^2.1.0",
+    "http-status-codes": "^2.1.4",
+    "mithyautils": "git+ssh://git-codecommit.ap-southeast-1.amazonaws.com/v1/repos/MithyaUtils",
+    "moment": "^2.29.1"
+  },
+  "author": "Saurabh Gupta",
+  "license": "ISC"
+}
