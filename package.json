@@ -8,12 +8,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "ssh://git-codecommit.ap-southeast-1.amazonaws.com/v1/repos/loopback-component-trash"
+    "url": "https://github.com/mithya-team/loopback-component-trash.git"
   },
   "dependencies": {
     "http-status-code": "^2.1.0",
     "http-status-codes": "^2.1.4",
-    "mithyautils": "git+ssh://git-codecommit.ap-southeast-1.amazonaws.com/v1/repos/MithyaUtils",
+    "mithyautils": "https://github.com/mithya-team/mithya-utils.git",
     "moment": "^2.29.1"
   },
   "author": "Saurabh Gupta",
